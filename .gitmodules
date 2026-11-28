@@ -1,0 +1,158 @@
+[submodule "opencase"]
+	path = opencase
+	url = https://github.com/1EdTech/OpenCASE.git
+[submodule "opensalt"]
+	path = opensalt
+	url = https://github.com/opensalt/opensalt.git
+[submodule "credential-engine-schema"]
+	path = credential-engine-schema
+	url = https://github.com/CredentialEngine/Schema-Development.git
+[submodule "osmt"]
+	path = osmt
+	url = https://github.com/CredentialEngine/osmt.git
+[submodule "ceds-elements"]
+	path = ceds-elements
+	url = https://github.com/CEDStandards/CEDS-Elements.git
+[submodule "ed-fi-data-standard"]
+	path = ed-fi-data-standard
+	url = https://github.com/Ed-Fi-Alliance-OSS/Ed-Fi-Data-Standard.git
+[submodule "metacademy"]
+	path = metacademy
+	url = https://github.com/metacademy/metacademy-application.git
+[submodule "oppia"]
+	path = oppia
+	url = https://github.com/oppia/oppia.git
+	shallow = true
+[submodule "carpentries-workbench-template-md"]
+	path = carpentries-workbench-template-md
+	url = https://github.com/carpentries/workbench-template-md.git
+[submodule "carpentries-sandpaper"]
+	path = carpentries-sandpaper
+	url = https://github.com/carpentries/sandpaper.git
+[submodule "odin-project-curriculum"]
+	path = odin-project-curriculum
+	url = https://github.com/TheOdinProject/curriculum.git
+	shallow = true
+[submodule "freecodecamp"]
+	path = freecodecamp
+	url = https://github.com/freeCodeCamp/freeCodeCamp.git
+	shallow = true
+[submodule "pathmx-paths"]
+	path = pathmx-paths
+	url = https://github.com/pathmx/pathmx-paths.git
+[submodule "common-cartridge-viewer"]
+	path = common-cartridge-viewer
+	url = https://github.com/instructure/common-cartridge-viewer.git
+[submodule "multi-version-common-cartridge"]
+	path = multi-version-common-cartridge
+	url = https://github.com/vhl/multi_version_common_cartridge.git
+[submodule "cc2olx"]
+	path = cc2olx
+	url = https://github.com/openedx/cc2olx.git
+[submodule "saylor-course-backups"]
+	path = saylor-course-backups
+	url = https://github.com/saylordotorg/course_backups.git
+	shallow = true
+[submodule "openedx-demo-course"]
+	path = openedx-demo-course
+	url = https://github.com/openedx/openedx-demo-course.git
+	shallow = true
+[submodule "openedx-core"]
+	path = openedx-core
+	url = https://github.com/openedx/openedx-core.git
+	shallow = true
+[submodule "scorm-2004-4ed-sample-rte"]
+	path = scorm-2004-4ed-sample-rte
+	url = https://github.com/adlnet/SCORM-2004-4ed-SampleRTE.git
+[submodule "cmi5-spec"]
+	path = cmi5-spec
+	url = https://github.com/AICC/CMI-5_Spec_Current.git
+[submodule "catapult"]
+	path = catapult
+	url = https://github.com/adlnet/CATAPULT.git
+	shallow = true
+[submodule "qti-examples"]
+	path = qti-examples
+	url = https://github.com/1EdTech/qti-examples.git
+[submodule "citolab-qti-components"]
+	path = citolab-qti-components
+	url = https://github.com/Citolab/qti-components.git
+[submodule "qti3-item-player"]
+	path = qti3-item-player
+	url = https://github.com/amp-up-io/qti3-item-player.git
+[submodule "openbadges-specification"]
+	path = openbadges-specification
+	url = https://github.com/1EdTech/openbadges-specification.git
+[submodule "lrmi"]
+	path = lrmi
+	url = https://github.com/dcmi/lrmi.git
+[submodule "schemaorg"]
+	path = schemaorg
+	url = https://github.com/schemaorg/schemaorg.git
+	shallow = true
+[submodule "xapi-spec"]
+	path = xapi-spec
+	url = https://github.com/adlnet/xAPI-Spec.git
+[submodule "xapi-profiles"]
+	path = xapi-profiles
+	url = https://github.com/adlnet/xapi-profiles.git
+[submodule "caliper-spec"]
+	path = caliper-spec
+	url = https://github.com/1EdTech/caliper-spec.git
+[submodule "liascript"]
+	path = liascript
+	url = https://github.com/LiaScript/LiaScript.git
+[submodule "pretext"]
+	path = pretext
+	url = https://github.com/PreTeXtBook/pretext.git
+	shallow = true
+[submodule "runestone-rs"]
+	path = runestone-rs
+	url = https://github.com/RunestoneInteractive/rs.git
+[submodule "quarto-cli"]
+	path = quarto-cli
+	url = https://github.com/quarto-dev/quarto-cli.git
+	shallow = true
+[submodule "openstax-cnxml"]
+	path = openstax-cnxml
+	url = https://github.com/openstax/cnxml.git
+[submodule "openstax-osbooks-biology-bundle"]
+	path = openstax-osbooks-biology-bundle
+	url = https://github.com/openstax/osbooks-biology-bundle.git
+	shallow = true
+[submodule "h5p-php-library"]
+	path = h5p-php-library
+	url = https://github.com/h5p/h5p-php-library.git
+[submodule "ricecooker"]
+	path = ricecooker
+	url = https://github.com/learningequality/ricecooker.git
+[submodule "kolibri-studio"]
+	path = kolibri-studio
+	url = https://github.com/learningequality/studio.git
+	shallow = true
+[submodule "le-utils"]
+	path = le-utils
+	url = https://github.com/learningequality/le-utils.git
+[submodule "ocw-studio"]
+	path = ocw-studio
+	url = https://github.com/mitodl/ocw-studio.git
+[submodule "ocw-hugo-themes"]
+	path = ocw-hugo-themes
+	url = https://github.com/mitodl/ocw-hugo-themes.git
+[submodule "libretexts"]
+	path = libretexts
+	url = https://github.com/LibreTexts/Libretext.git
+	shallow = true
+[submodule "obsidian-dataview"]
+	path = obsidian-dataview
+	url = https://github.com/blacksmithgu/obsidian-dataview.git
+[submodule "markdowndb"]
+	path = markdowndb
+	url = https://github.com/flowershow/markdowndb.git
+[submodule "zk"]
+	path = zk
+	url = https://github.com/zk-org/zk.git
+[submodule "linkml"]
+	path = linkml
+	url = https://github.com/linkml/linkml.git
+	shallow = true
